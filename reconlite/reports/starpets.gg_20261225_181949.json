@@ -1,0 +1,141 @@
+{
+  "tool": "ReconLite",
+  "version": "1.2.0",
+  "scanned_at": "2026-12-25T16:19:49.707743+00:00",
+  "url": "https://starpets.gg/ru/blox-fruits",
+  "host": "starpets.gg",
+  "registered_domain": "starpets.gg",
+  "website": {
+    "requested_url": "https://starpets.gg/ru/blox-fruits",
+    "final_url": "https://starpets.gg/ru/blox-fruits",
+    "status_code": null,
+    "content_type": null,
+    "headers": {},
+    "bytes_read": 0,
+    "body_truncated": false,
+    "title": null,
+    "description": null,
+    "keywords": null,
+    "canonical": null,
+    "favicon": null,
+    "internal_links": [],
+    "external_links": [],
+    "social_links": [],
+    "robots_txt": null,
+    "sitemap_urls": [],
+    "legal": {
+      "links": [],
+      "text_mentions": []
+    },
+    "error": "Website request failed: DecodingError: Error -3 while decompressing data: incorrect header check",
+    "note": "Website content could not be retrieved. The remaining analysis modules will continue.",
+    "ssl_verification_failed": false
+  },
+  "domain": {
+    "domain": "starpets.gg",
+    "source": "RDAP (rdap.org)",
+    "registrar": null,
+    "registration_date": null,
+    "last_changed": null,
+    "expiration_date": null,
+    "statuses": [],
+    "nameservers": [],
+    "rdap_url": "https://rdap.org/domain/starpets.gg",
+    "error": "RDAP unavailable: Client error '404 Not Found' for url 'https://rdap.org/domain/starpets.gg'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  },
+  "dns": {
+    "domain": "starpets.gg",
+    "records": {
+      "A": [
+        "87.251.65.25"
+      ],
+      "AAAA": [],
+      "MX": [
+        "5 alt1.aspmx.l.google.com.",
+        "5 alt2.aspmx.l.google.com.",
+        "1 aspmx.l.google.com.",
+        "10 alt3.aspmx.l.google.com.",
+        "10 alt4.aspmx.l.google.com."
+      ],
+      "NS": [
+        "titan.ns.cloudflare.com.",
+        "reza.ns.cloudflare.com."
+      ],
+      "TXT": [],
+      "CNAME": [],
+      "SOA": [
+        "reza.ns.cloudflare.com. dns.cloudflare.com. 2422755978 10000 2400 604800 1800"
+      ]
+    },
+    "spf": [],
+    "dmarc": [
+      "v=DMARC1; p=reject; sp=reject; rua=mailto:report@starpets.gg; ruf=mailto:feedback@starpets.gg; pct=100"
+    ],
+    "dkim_known_selectors": {},
+    "note": "No result does not prove that a record does not exist. DKIM is checked only for a few common selectors."
+  },
+  "ips": [
+    {
+      "ip": "87.251.65.25",
+      "success": false,
+      "type": null,
+      "continent": null,
+      "country": null,
+      "region": null,
+      "city": null,
+      "isp": null,
+      "organization": null,
+      "asn": null,
+      "source": "ipwho.is",
+      "error": "IP lookup unavailable: Error -3 while decompressing data: incorrect header check",
+      "reverse_dns": "undefined.hostname.localhost"
+    }
+  ],
+  "ssl": {
+    "host": "starpets.gg",
+    "port": 443,
+    "valid": true,
+    "subject": "commonName=*.apineural.com",
+    "issuer": "countryName=GB, organizationName=Sectigo Limited, commonName=Sectigo Public Server Authentication CA DV R36",
+    "not_before": "Oct 20 00:00:00 2026 GMT",
+    "not_after": "May  6 23:59:59 2027 GMT",
+    "days_remaining": 132,
+    "tls_version": "TLSv1.3",
+    "san": [
+      "*.apineural.com",
+      "*.apineural.dev",
+      "*.starpets.gg",
+      "*.starpets.me",
+      "*.starpets.pw",
+      "*.startests.gg",
+      "*.vkpets.me",
+      "apineural.com",
+      "apineural.dev",
+      "starpets.gg",
+      "starpets.me",
+      "starpets.pw",
+      "startests.gg",
+      "vkpets.me"
+    ],
+    "error": null
+  },
+  "technologies": {
+    "detected": [],
+    "clues": [],
+    "note": "These are heuristic indicators, not a guaranteed or exhaustive technology list."
+  },
+  "safety": {
+    "mode": "Safe Mode",
+    "public_hosts_only": true,
+    "standard_ports_only": [
+      80,
+      443
+    ],
+    "redirects_validated": true,
+    "response_size_limited": true,
+    "javascript_executed": false,
+    "links_crawled": false,
+    "downloaded_files_executed": false
+  },
+  "disclaimer": "Application-level protections are enabled, but this is not a complete operating-system sandbox. Use Windows Sandbox for stronger isolation. Public metadata only; IP geolocation is approximate; technology detection is heuristic."
+}
